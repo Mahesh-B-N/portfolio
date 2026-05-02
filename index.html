@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Portfolio | Access Granted</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <div class="global-screen-effect"></div>
+
+    <!-- 1. THE NEURAL PRELOADER -->
+    <div id="loader">
+        <div class="brain-container">
+            <img src="brain_logo.png" alt="Brain Logo" class="brain-icon">
+            <div class="scan-line"></div>
+        </div>
+        <div class="loading-text">BOOTING_NEURAL_CORE... <span id="percent">0</span>%</div>
+    </div>
+
+    <!-- 2. THE MAIN INTERFACE -->
+    <main id="app-interface" class="hidden">
+        <nav>
+            <div class="nav-container">
+                <!-- 1. LOGO -->
+                <div class="nav-logo">
+                    <span class="logo-bracket">[</span>
+                    <span class="logo-text">MAHESH_BN</span>
+                    <span class="logo-bracket">]</span>
+                </div>
+
+                <!-- 2. DESKTOP LINKS -->
+                <div class="nav-links">
+                    <a href="#home" class="nav-link" style="--i:1">HOME</a>
+                    <a href="#about" class="nav-link" style="--i:2">ABOUT</a>
+                    <a href="#skills" class="nav-link" style="--i:3">SKILLS</a>
+                    <a href="#experience" class="nav-link" style="--i:4">EXPERIENCE</a>
+                    <a href="#projects" class="nav-link" style="--i:5">PROJECTS</a>
+                    <a href="#education" class="nav-link" style="--i:6">EDUCATION</a>
+                    <a href="#contact" class="nav-link" style="--i:7">CONTACT</a>
+                </div>
+
+                <!-- 3. MOBILE TOGGLE -->
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+
+
+        <!-- 1. Hero Section -->
+        <section class="home-section" id="home">
+            <div class="hero-content">
+                <div class="sys-label0">FULLNAME: <span class="white-text">MAHESH BABU N</span></div>
+                <h1 class="reveal-text">Java Full Stack Developer</h1>
+
+                <div class="role-wrapper">
+                    <span class="prefix">ACTIVE_ROLES: </span>
+                    <span id="role-text" class="accent-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+
+                <p class="subtitle">Building scalable backend systems & modern web apps</p>
+                <p class="subtitle">✔ Available for Full-Time Opportunities</p>
+                <div class="cta-group">
+                    <a href="#projects" class="view-btn">VIEW_PROJECTS</a>
+                    <a href="Mahesh Babu N Full Stack Developer.pdf" class="secondary-btn">DOWNLOAD_RESUME</a>
+                </div>
+            </div>
+
+            <!-- PROFILE PHOTO WITH GLITCH -->
+            <div class="hero-image-area">
+                <div class="glitch-container">
+                    <div class="scanline-overlay"></div>
+                    <!-- Your Profile Photo -->
+                    <img src="profile.jpg" alt="Profile" class="glitch-img profile-photo">
+                    <!-- Glitch Layers (Created via CSS pseudo-elements) -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Section -->
+        <section id="about" class="about-section">
+            <div class="section-header" data-reveal>
+                <span class="header-index">01</span>
+                <span class="header-label">FILE_SYSTEM // <span class="white-text">ABOUT_ME</span></span>
+                <div class="header-line"></div>
+            </div>
+            <div class="data-frame" data-reveal>
+                <!-- Top bar of the window -->
+                <div class="frame-header">
+                    <span class="file-path">C:\USER\MAHESH_BN\BIO_LOG.DAT</span>
+                    <div class="window-controls">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+
+                <div class="frame-body">
+                    
+                    <div class="bio-content">
+                        <!-- Line numbers for tech feel -->
+                        <div class="line-numbers">
+                            01<br>02<br>03<br>04<br>05<br>06
+                        </div>
+                        
+                        <p class="bio-text">
+                            I'm a passionate <span class="highlight">Java Developer</span> and web developer with strong skills in <span class="highlight">Java, MySQL</span>, and modern web technologies like <span class="highlight">HTML, CSS, JavaScript, and React</span>. 
+                            I've gained hands-on experience by building <span class="highlight">project management systems</span> and <span class="highlight">travel management platforms</span>, which has helped me strengthen my backend development skills, database handling, and ability to create clean, intuitive user interfaces. 
+                            I love combining analytical thinking with creative problem-solving to build applications that are reliable, scalable, and visually appealing.
+                        </p>
+                    </div>
+
+                    <!-- Footer status -->
+                    <div class="frame-footer">
+                        <span class="status-code">STATUS: STABLE</span>
+                        <span class="encryption">ENCRYPTION: AES-256</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-header" data-reveal>
+                <span class="header-index">03</span>
+                <span class="header-label">FILE_SYSTEM // <span class="white-text">TECHNICAL_SKILLS</span></span>
+                <div class="header-line"></div>
+            </div>
+            <div class="skills-grid">
+                <!-- Backend Module -->
+                <div class="skill-category" data-reveal>
+                    <div class="cat-title">BACKEND_MODULE</div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>JAVA (Core, OPP, JDBC)</span><span class="skill-val">80%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>SERVLETS & JSP</span><span class="skill-val">70%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 70%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>MVC Architecture</span><span class="skill-val">70%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 70%"></div></div>
+                    </div>
+                </div>
+
+                <!-- Frontend Module -->
+                <div class="skill-category" data-reveal>
+                    <div class="cat-title">FRONTEND_CORE</div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>HTML / CSS</span><span class="skill-val">90%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>JAVASCRIPT</span><span class="skill-val">80%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>REACT_JS</span><span class="skill-val">65%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 65%"></div></div>
+                    </div>
+                </div>
+
+                <!-- Spring Boot -->
+                <div class="skill-category" data-reveal>
+                    <div class="cat-title">SPRING_BOOT</div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Spring Boot (REST APIs, DI)</span><span class="skill-val">65%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 65%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>JPA / Hibernate</span><span class="skill-val">60%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 60%"></div></div>
+                    </div>
+                </div>
+
+                <!-- Tools/Other -->
+                <div class="skill-category" data-reveal>
+                    <div class="cat-title">SYSTEM_TOOLS</div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>GIT / GITHUB</span><span class="skill-val">85%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>REST_APIs</span><span class="skill-val">75%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 75%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>MAVEN</span><span class="skill-val">60%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 60%"></div></div>
+                    </div>
+                </div>
+
+                <!-- Database Module -->
+                <div class="skill-category" data-reveal>
+                    <div class="cat-title">DATABASE_MANAGEMENT</div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>MySQL</span><span class="skill-val">85%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>MONGO_DB</span><span class="skill-val">60%</span></div>
+                        <div class="skill-bar"><div class="fill" style="--width: 60%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Experience Section -->
+        <section id="experience" class="experience-section">
+            <!-- Small label like the Hero section -->
+            <div class="section-header" data-reveal>
+                <span class="header-index">03</span>
+                <span class="header-label">FILE_SYSTEM // <span class="white-text">EXPERIENCE</span></span>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="terminal-frame" data-reveal>
+                <div class="terminal-header">
+                    <div class="header-left">
+                        <span class="status-indicator"></span>
+                        <span class="file-name">CAREER_MANIFEST.log</span>
+                    </div>
+                    <div class="header-right">PC_USER: MAHESH_BN</div>
+                </div>
+
+                <div class="terminal-content">
+                    <!-- Event 01 -->
+                    <div class="log-entry">
+                    <div class="logo-frame">
+                        <div class="corner-top"></div>
+                        <img src="Pentagon.png" class="company-logo-img">
+                        <div class="corner-bottom"></div>
+                    </div>
+
+                    <div class="log-data">
+                        <!-- Start and End Dates -->
+                        <div class="log-timestamp">
+                            [SESSION_START: 09-04-2025] <span class="separator">>></span> [SESSION_END: 15-12-2025]
+                        </div>
+                        
+                        <div class="log-title">_role: <span class="highlight">"Java Full-Stack Developer Intern"</span> <span class="loc">@PENTAGON_SPACE</span></div>
+
+                        <!-- Responsibilities Section -->
+                        <div class="work-description">
+                            <span class="log-label">Work:</span>
+                            <ul>
+                                <li> Developed backend modules using Java and Spring Boot for web applications.</li>
+                                <li> Implemented database connectivity using JDBC and MySQL for CRUD operations.</li>
+                                <li> Designed responsive UI components using HTML, CSS, and JavaScript.</li>
+                                <li> Followed MVC architecture to structure scalable web applications.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Technologies Used -->
+                        <div class="tech-dependencies">
+                            <span class="log-label">CORE_DEPENDENCIES:</span>
+                            <div class="tech-tags">
+                                <span class="tag">CORE_JAVA</span>
+                                <span class="tag">SPRING_BOOT</span>
+                                <span class="tag">MYSQL</span>
+                                <span class="tag">JDBC</span>
+                                <span class="tag">Html/CSS</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">REACT_JS</span>
+                                <span class="tag">MVC_ARCHITECTURE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+ 
+                <!-- Event 02 -->
+                <div class="log-entry">
+                <div class="logo-frame">
+                    <div class="corner-top"></div>
+                        <img src="Aurelia.png" class="company-logo-img">
+                    <div class="corner-bottom"></div>
+                </div>
+
+                    <div class="log-data">
+                        <!-- Start and End Dates -->
+                        <div class="log-timestamp">
+                            [SESSION_START: 16-02-2025] <span class="separator">>></span> [SESSION_END: 30-03-2025]
+                        </div>
+                        
+                        <div class="log-title">_role: <span class="highlight">"Mern Stack Developer Intern"</span> <span class="loc">@Aurelia_Technologies_Pvt_Ltd</span></div>
+
+                        <!-- Responsibilities Section -->
+                        <div class="work-description">
+                            <span class="log-label">Work:</span>
+                            <ul>
+                                <li> Built responsive web interfaces using HTML, CSS (SASS), JavaScript, and React.js.</li>
+                                <li> Used GitHub for version control and collaborative development.</li>
+                                <li> Debugged and resolved issues during real-time project development.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Technologies Used -->
+                        <div class="tech-dependencies">
+                            <span class="log-label">CORE_DEPENDENCIES:</span>
+                            <div class="tech-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS / SASS</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">REACT_JS</span>
+                                <span class="tag">GitHub</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                    <!-- System Warning at bottom for flare -->
+                    <div class="log-entry warning">
+                        <div class="log-data">
+                            <span class="error-text">[ERROR]</span> Potential creativity overflow detected in system "MAHESH_BN".
+                        </div>
+                    </div>
+            </div>
+        </section>
+
+        <!-- 4. Projects Section -->
+        <section id="projects" class="projects-section">
+        <div class="section-header" data-reveal>
+            <span class="header-index">04</span>
+            <span class="header-label">FILE_SYSTEM // <span class="white-text">PROJECTS</span></span>
+            <div class="header-line"></div>
+        </div>
+        
+        <div class="project-grid">
+            <!-- Project 01 -->
+            <div class="project-card" data-reveal>
+                <div class="project-preview">
+                    <div class="scan-bar"></div>
+                    <div class="preview-overlay"></div>
+                    <img src="Project1.png" alt="Project Alpha" class="project-img">
+                    <div class="corner-id">P_01</div>
+                </div>
+                
+                <div class="project-info">
+                    <h3 class="project-title" data-value="ProjectFlow">ProjectFlow</h3>
+                    <p class="project-desc">ProjectFlow is a full-stack web application designed to manage projects and track tasks efficiently. It enables users to organize workflows, monitor progress, and collaborate through an intuitive interface.</p>
+                    
+                    <div class="tech-tags">
+                        <span class="tag">JAVA</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">SPRING_BOOT</span>
+                        <span class="tag">MONGODB</span>
+                    </div>
+                    
+                    <!-- PROJECT DEMO MODAL -->
+
+                    <div class="project-links">
+                            <a href="#" class="view-btn play-demo" data-video="./ProjectFlow.mp4">
+                                <span class="btn-icon">▶</span> Live_Demo
+                            </a>
+                        <a href="https://github.com/Mahesh-B-N/ProjectFlow-fullstack-app" class="view-btn github0">SOURCE_CODE</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Project 02 -->
+            <div class="project-card" data-reveal>
+                <div class="project-preview">
+                    <div class="scan-bar"></div>
+                    <div class="preview-overlay"></div>
+                    <img src="Project2.png" alt="Project Beta" class="project-img">
+                    <div class="corner-id">P_02</div>
+                </div>
+                
+                <div class="project-info">
+                    <h3 class="project-title" data-value="Travel-Management-System">Travel_Management_System</h3>
+                    <p class="project-desc">Travel Management System is a Java-based application designed to manage travel bookings, customer details, and tour information efficiently. It allows users to explore travel options, manage reservations, and organize travel-related data through a simple interface. </p>
+                    
+                    <div class="tech-tags">
+                        <span class="tag">JAVA</span>
+                        <span class="tag">JSP</span>
+                        <span class="tag">SERVLETS</span>
+                        <span class="tag">MYSQL</span>
+                    </div>
+
+                    <!-- PROJECT DEMO MODAL -->
+                    
+                    <div class="project-links">
+                        <a href="#" class="view-btn play-demo" data-video="./Travel Management System.mp4">
+                                <span class="btn-icon">▶</span> Live_Demo
+                            </a>
+                        <a href="https://github.com/Mahesh-B-N/Travel-Management-System" class="view-btn github0">SOURCE_CODE</a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+
+        <div id="video-modal" class="modal-overlay hidden">
+            <div class="modal-frame">
+                <div class="modal-header">
+                    <div class="header-left">
+                        <span class="pulse-dot red"></span>
+                        <span id="modal-project-name">SYSTEM_REPLAY.exe</span>
+                    </div>
+                    <button id="close-modal" class="close-btn">[ X ]</button>
+                </div>
+                <div class="video-container">
+                    <div class="scanner-bar"></div>
+                    <video id="project-video" controls></video>
+                </div>
+                <div class="modal-footer">
+                    <span>STATUS: STREAMING_ACTIVE</span>
+                    <span>ENCRYPTION: 256-BIT_SSL</span>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+
+    <!-- 5. Education Section -->
+    <section id="education" class="education-section">
+    <div class="section-header" data-reveal>
+        <span class="header-index">05</span>
+        <span class="header-label">FILE_SYSTEM // <span class="white-text">EDUCATION</span></span>
+        <div class="header-line"></div>
+    </div>
+        
+        <div class="edu-timeline">
+            <!-- Degree 01 -->
+            <div class="edu-module" data-reveal>
+                <div class="edu-indicator">
+                    <div class="edu-dot"></div>
+                    <div class="edu-line"></div>
+                </div>
+                
+                <div class="edu-card">
+                    <div class="edu-header">
+                        <span class="edu-status">STATUS: COMPLETED</span>
+                        <span class="edu-year">2022 - 2025</span>
+                    </div>
+                    
+                    <div class="edu-body">
+                        <h3 class="degree-title">BACHELOR OF ENGINEERING — INFORMATION SCIENCE & ENGINEERING</h3>
+                        <div class="institution">
+                            <span class="loc-icon">@</span> GM Institute of Technology, Davangere
+                        </div>
+                    </div>
+                    
+                    <div class="edu-footer">
+                        <div class="score-label">ACADEMIC_SCORE:</div>
+                        <div class="score-value">8.01 CGPA</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Degree 02 (High School / Pre-University) -->
+            <div class="edu-module" data-reveal>
+                <div class="edu-indicator">
+                    <div class="edu-dot"></div>
+                    <div class="edu-line"></div>
+                </div>
+                
+                <div class="edu-card">
+                    <div class="edu-header">
+                        <span class="edu-status">STATUS: COMPLETED</span>
+                        <span class="edu-year">2019 - 2022</span>
+                    </div>
+                    
+                    <div class="edu-body">
+                        <h3 class="degree-title">DIPLOMA — COMPUTER SCIENCE & ENGINEERING</h3>
+                        <div class="institution">
+                            <span class="loc-icon">@</span> Jain Polytechnic, Davangere
+                        </div>
+                    </div>
+                    
+                    <div class="edu-footer">
+                        <div class="score-label">ACADEMIC_SCORE:</div>
+                        <div class="score-value">65.9%</div>
+                    </div>
+                </div>
+            </div>
+
+                        <!-- Degree 02 (High School / Pre-University) -->
+            <div class="edu-module" data-reveal>
+                <div class="edu-indicator">
+                    <div class="edu-dot"></div>
+                    <div class="edu-line"></div>
+                </div>
+                
+                <div class="edu-card">
+                    <div class="edu-header">
+                        <span class="edu-status">STATUS: COMPLETED</span>
+                        <span class="edu-year">2019</span>
+                    </div>
+                    
+                    <div class="edu-body">
+                        <h3 class="degree-title">10th std</h3>
+                        <div class="institution">
+                            <span class="loc-icon">@</span> Lions School, Davangere
+                        </div>
+                    </div>
+                    
+                    <div class="edu-footer">
+                        <div class="score-label">ACADEMIC_SCORE:</div>
+                        <div class="score-value">67.84%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section id="contact" class="contact-section">
+    <div class="section-header" data-reveal>
+        <span class="header-index">06</span>
+        <span class="header-label">FILE_SYSTEM // <span class="white-text">CONTACT</span></span>
+        <div class="header-line"></div>
+    </div>
+        
+        <div class="contact-frame">
+            <div class="terminal-header">
+                <span class="pulse-dot green"></span> DIRECT_NEURAL_LINK.exe
+            </div>
+            
+            <!-- Replace YOUR_FORM_ID with the ID you get from formspree.io -->
+            <form class="uplink-form" id="contact-form" action="https://formspree.io/f/xreyyjpk" method="POST">
+                <div class="input-group">
+                    <label>SENDER_IDENT:</label>
+                    <input type="text" name="name" placeholder="ENTER_NAME" required>
+                </div>
+                
+                <div class="input-group">
+                    <label>RETURN_PATH:</label>
+                    <input type="email" name="email" placeholder="ENTER_EMAIL_ADDR" required>
+                </div>
+                
+                <div class="input-group">
+                    <label>MESSAGE_BODY:</label>
+                    <textarea name="message" rows="5" placeholder="TYPE_MESSAGE_HERE..." required></textarea>
+                </div>
+                
+                <!-- THE PROGRESS AREA -->
+                <div id="status-container" class="hidden">
+                    <div class="status-text">UPLOADING_DATA... <span id="upload-pct">0%</span></div>
+                    <div class="progress-bar"><div id="progress-fill"></div></div>
+                </div>
+
+                <button type="submit" id="submit-btn" class="transmit-btn">
+                    <span class="btn-text">INITIATE_UPLINK</span>
+                    <div class="btn-glow-layer"></div>
+                </button>
+            </form>
+        </div>
+    </section>
+
+        <!-- Footer -->
+        <footer class="tech-footer">
+            <div class="footer-divider"></div>
+
+            <div class="relays-container">
+                <span class="relays-prefix">RELAYS_ACTIVE //</span>
+                
+                <div class="link-chips">
+                    <a href="https://www.linkedin.com/in/maheshbn/" target="_blank" class="chip">
+                        <span class="chip-bracket">[</span>
+                        <span class="chip-text">LINKEDIN</span>
+                        <span class="chip-bracket">]</span>
+                    </a>
+
+                    <a href="https://github.com/Mahesh-B-N" target="_blank" class="chip">
+                        <span class="chip-bracket">[</span>
+                        <span class="chip-text">GITHUB</span>
+                        <span class="chip-bracket">]</span>
+                    </a>
+
+                    <a href="mailto:maheshbn2708@gmail.com" class="chip">
+                        <span class="chip-bracket">[</span>
+                        <span class="chip-text">E_MAIL</span>
+                        <span class="chip-bracket">]</span>
+                    </a>
+
+                    <a href="Phone:+918217585027" class="chip">
+                        <span class="chip-bracket">[</span>
+                        <span class="chip-text">+91 8217585027</span>
+                        <span class="chip-bracket">]</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-legal">
+                <p>SYSTEM_CORE_v1.0 // MAHESH_BN // © 2025</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
